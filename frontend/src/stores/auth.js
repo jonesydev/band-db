@@ -9,13 +9,13 @@ export const useAuthStore = defineStore('auth', () => {
 
   const isAuthenticated = computed(() => !!user.value && !!token.value);
   
-  async function login(email, password) {
+  async function login(username, password) {
     
     try {
       const response = await fetch('/login', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(email, password),
+        body: JSON.stringify({ username, password }),
       });
 
       if (!response.ok) {

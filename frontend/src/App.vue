@@ -5,13 +5,13 @@
 <template>
   
   <nav>
-    <RouterLink to="/">Home</RouterLink> | 
-    <RouterLink to="/about">About</RouterLink> |
-    <RouterLink to="/login">Login</RouterLink> | 
-    <RouterLink to="/artist">Artist</RouterLink> | 
-    <RouterLink to="/album">Album</RouterLink> | 
-    <RouterLink to="/label">Label</RouterLink> | 
-    <RouterLink to="/personnel">Personnel</RouterLink>
+    <RouterLink to="/api/">Home</RouterLink> | 
+    <RouterLink to="/api/about">About</RouterLink> |
+    <RouterLink to="/api/login">Login</RouterLink> | 
+    <RouterLink to="/api/artist">Artist</RouterLink> | 
+    <RouterLink to="/api/album">Album</RouterLink> | 
+    <RouterLink to="/api/label">Label</RouterLink> | 
+    <RouterLink to="/api/personnel">Personnel</RouterLink>
   </nav>
   
   <div id="app">      

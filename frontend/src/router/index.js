@@ -12,13 +12,13 @@ import LoginView from '@/views/LoginView.vue'
 const router = createRouter({
   history: createWebHistory(),
   routes: [
-    { path: '/', name: 'home', component: HomeView },
-    { path: '/about', name: 'about', component: AboutView },
-    { path: '/login', name: 'login', component: LoginView },
-    { path: '/artist', name: 'artist', component: ArtistView, requireAuth: true },
-    { path: '/album', name: 'album', component: AlbumView , requireAuth: true },
-    { path: '/label', name: 'label', component: LabelView, requireAuth: true },
-    { path: '/personnel', name: 'personnel', component: PersonnelView, requireAuth: true },    
+    { path: '/api/', name: 'home', component: HomeView },
+    { path: '/api/about', name: 'about', component: AboutView },
+    { path: '/api/login', name: 'login', component: LoginView },
+    { path: '/api/artist', name: 'artist', component: ArtistView, requireAuth: true },
+    { path: '/api/album', name: 'album', component: AlbumView , requireAuth: true },
+    { path: '/api/label', name: 'label', component: LabelView, requireAuth: true },
+    { path: '/api/personnel', name: 'personnel', component: PersonnelView, requireAuth: true },    
   ]
 })
 
